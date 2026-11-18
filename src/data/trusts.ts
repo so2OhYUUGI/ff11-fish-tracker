@@ -2111,7 +2111,7 @@ export const TRUSTS: TrustMaster[] = [
     "party_name": "Joachim",
     "job": "吟遊詩人",
     "combatType": "支援",
-    "isLimited": true,
+    "isLimited": false,
     "acquireInfo": "継続ログインキャンペーンなど",
     "item": {
       "id": 10117,
