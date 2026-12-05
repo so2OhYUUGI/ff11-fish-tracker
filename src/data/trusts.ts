@@ -1545,6 +1545,25 @@ export const TRUSTS: TrustMaster[] = [
     "affiliation": "ウィンダス"
   },
   {
+    "id": 1019,
+    "en": "Shantotto",
+    "ja": "シャントットII",
+    "icon_id": 1029,
+    "party_name": "Shantotto",
+    "job": "黒魔道士",
+    "combatType": "魔法攻撃",
+    "isLimited": false,
+    "acquireInfo": "継続ログインキャンペーンなど",
+    "item": {
+      "id": 10187,
+      "en": "Cipher: Shantotto II",
+      "ja": "盟-シャントットII",
+      "desc_jp": "『シャントット』の力が宿った巻物。\n強い魔力によりシャントットの力を借りることができる。",
+      "desc_en": "A scroll inscribed with strange symbols that seal away the puissance of a Tarutaru named Shantotto. Chanting the enigmatic script summons her alter ego to the bearer's side."
+    },
+    "affiliation": "ウィンダス"
+  },
+  {
     "id": 961,
     "en": "Kukki-Chebukki",
     "ja": "クッキーチェブキー",
